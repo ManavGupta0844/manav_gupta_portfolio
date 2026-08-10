@@ -81,11 +81,11 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-base sm:text-lg text-gray-300 max-w-xl leading-relaxed mb-10"
           >
-            Building scalable full-stack applications used by{" "}
+            Software Developer with hands-on experience in building{" "}
             <span className="text-white font-semibold underline decoration-accent-indigo underline-offset-4">
-              12,000+ merchants
+              full-stack applications
             </span>{" "}
-            in production. Specialized in frontend excellence, high-performance backends, and AI integrations.
+            across web and mobile platforms. Specialized in optimizing performance, building scalable systems, and integrating AI-driven insights.
           </motion.p>
 
           {/* CTAs */}
@@ -114,13 +114,15 @@ export default function Hero() {
               <span>Contact Me</span>
             </a>
 
-            <button
-              onClick={() => window.print()}
-              className="px-6 py-3.5 rounded-xl text-gray-400 hover:text-white hover:underline text-sm font-semibold tracking-wide flex items-center space-x-1 transition-all"
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-6 py-3.5 rounded-xl text-gray-400 hover:text-white hover:underline text-sm font-semibold tracking-wide flex items-center space-x-1 transition-all cursor-pointer"
             >
               <span>Download Resume</span>
               <ArrowUpRight className="w-4 h-4" />
-            </button>
+            </a>
           </motion.div>
         </div>
 

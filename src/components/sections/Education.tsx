@@ -11,19 +11,19 @@ interface CertificationItem {
 
 const CERTIFICATIONS: CertificationItem[] = [
   {
-    title: "Advanced Web Development",
-    issuer: "Coding Ninjas",
-    detail: "Full Stack MERN & Web Architecture",
+    title: "Data Structures and Algorithms",
+    issuer: "Coursera",
+    detail: "Core algorithms, data structure design, time & space complexity optimization",
+  },
+  {
+    title: "Software Engineering Specialization",
+    issuer: "Coursera",
+    detail: "System design, software architecture patterns, and agile engineering practices",
   },
   {
     title: "Frontend Developer (React)",
     issuer: "HackerRank",
-    detail: "Verified React & JS core concepts",
-  },
-  {
-    title: "Generative AI Specialization",
-    issuer: "Google Cloud",
-    detail: "45+ hours, 24 skill badges covering LLMs, diffusion models, and AI APIs",
+    detail: "Verified expertise in React, component architecture, state management, and modern JS",
   }
 ];
 

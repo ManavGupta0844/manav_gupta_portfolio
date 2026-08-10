@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Manav Gupta | Software Developer Portfolio",
-  description: "Portfolio of Manav Gupta, a Software Developer specialized in building scalable full-stack applications used by 12,000+ merchants. Focused on high-performance web systems, analytics, and interactive UX.",
-  keywords: ["Manav Gupta", "Software Developer", "Full Stack Engineer", "React", "Next.js", "Java", "Node.js", "Portfolio", "Gurugram", "India"],
+  description: "Portfolio of Manav Gupta, a Software Developer specialized in building scalable full-stack applications across web and mobile platforms. Focused on high-performance systems, latency optimization, and intuitive UX.",
+  keywords: ["Manav Gupta", "Software Developer", "Full Stack Engineer", "React", "Next.js", "Java", "Node.js", "React Native", "Portfolio", "Bangalore", "India"],
   authors: [{ name: "Manav Gupta" }],
   creator: "Manav Gupta",
   metadataBase: new URL("https://manavgupta.vercel.app"),
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://manavgupta.vercel.app",
     title: "Manav Gupta | Software Developer Portfolio",
-    description: "Building scalable full-stack applications used by 12,000+ merchants in production.",
+    description: "Building scalable full-stack applications with hands-on experience across web and mobile platforms.",
     siteName: "Manav Gupta Portfolio",
     images: [
       {
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Manav Gupta | Software Developer Portfolio",
-    description: "Building scalable full-stack applications used by 12,000+ merchants in production.",
+    description: "Building scalable full-stack applications with hands-on experience across web and mobile platforms.",
     creator: "@ManavGupta0844",
   },
   robots: {
@@ -59,6 +59,13 @@ const jsonLd = {
   "name": "Manav Gupta",
   "jobTitle": "Software Developer",
   "url": "https://manavgupta.vercel.app",
+  "telephone": "+91-8544970148",
+  "email": "gmanav405@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Bangalore",
+    "addressCountry": "India"
+  },
   "sameAs": [
     "https://github.com/ManavGupta0844",
     "https://linkedin.com/in/manav-gupta2804"
@@ -66,14 +73,21 @@ const jsonLd = {
   "knowsAbout": [
     "Software Development",
     "Full-Stack Web Development",
-    "React",
+    "React.js",
     "Next.js",
+    "React Native",
     "Java",
-    "PostgreSQL",
     "Node.js",
     "TypeScript",
     "Python",
-    "Docker"
+    "PostgreSQL",
+    "MongoDB",
+    "BigQuery",
+    "Elasticsearch",
+    "Redis",
+    "Docker",
+    "Kubernetes",
+    "OpenAI GPT-5"
   ],
   "worksFor": {
     "@type": "Organization",
@@ -90,6 +104,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
       style={{ colorScheme: "dark" }}
     >
@@ -99,7 +114,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-background-dark text-gray-100 font-sans selection:bg-accent-indigo/30 selection:text-white">
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col bg-background-dark text-gray-100 font-sans selection:bg-accent-indigo/30 selection:text-white"
+      >
         {children}
       </body>
     </html>

@@ -19,13 +19,13 @@ export default function Skills() {
       skills: ["Java", "JavaScript", "TypeScript", "Python"],
     },
     {
-      title: "Frontend",
+      title: "Frameworks & Frontend",
       icon: <Monitor className="w-5 h-5 text-cyan-400" />,
       color: "border-cyan-500/20 text-cyan-400",
       skills: ["React.js", "Next.js", "React Native"],
     },
     {
-      title: "Backend",
+      title: "Backend & APIs",
       icon: <Cpu className="w-5 h-5 text-emerald-400" />,
       color: "border-emerald-500/20 text-emerald-400",
       skills: ["Node.js", "Flask"],
@@ -40,13 +40,13 @@ export default function Skills() {
       title: "Tools & DevOps",
       icon: <Settings className="w-5 h-5 text-orange-400" />,
       color: "border-orange-500/20 text-orange-400",
-      skills: ["Docker", "Redis", "Elasticsearch", "Git"],
+      skills: ["Git", "Docker", "Elasticsearch", "Redis", "Kubernetes"],
     },
     {
-      title: "AI Tools",
+      title: "AI Tools & Models",
       icon: <Sparkles className="w-5 h-5 text-purple-400" />,
       color: "border-purple-500/20 text-purple-400",
-      skills: ["Cursor", "GitHub Copilot", "Claude Code"],
+      skills: ["Cursor", "GitHub Copilot", "Claude Code", "OpenAI GPT-5"],
     },
   ];
 

@@ -18,8 +18,8 @@ export default function About() {
         <div className="pl-4 border-l border-white/5 space-y-1">
           <p>&ldquo;<span className="text-accent-cyan">name</span>&rdquo;: &ldquo;Manav Gupta&rdquo;,</p>
           <p>&ldquo;<span className="text-accent-cyan">role</span>&rdquo;: &ldquo;Software Developer&rdquo;,</p>
-          <p>&ldquo;<span className="text-accent-cyan">focus</span>&rdquo;: &ldquo;Full-stack Systems, Performance&rdquo;,</p>
-          <p>&ldquo;<span className="text-accent-cyan">location</span>&rdquo;: &ldquo;Gurugram, India&rdquo;,</p>
+          <p>&ldquo;<span className="text-accent-cyan">focus</span>&rdquo;: &ldquo;Full-stack Systems, Performance, Scalability&rdquo;,</p>
+          <p>&ldquo;<span className="text-accent-cyan">location</span>&rdquo;: &ldquo;Bangalore, India&rdquo;,</p>
           <p>&ldquo;<span className="text-accent-cyan">motto</span>&rdquo;: &ldquo;Solve real-world problems with scalable code.&rdquo;</p>
         </div>
       )
@@ -58,8 +58,8 @@ export default function About() {
         <div className="pl-4 border-l border-white/5 space-y-1">
           <p>&ldquo;<span className="text-accent-cyan">name</span>&rdquo;: &ldquo;Manav Gupta&rdquo;,</p>
           <p>&ldquo;<span className="text-accent-cyan">role</span>&rdquo;: &ldquo;Software Developer&rdquo;,</p>
-          <p>&ldquo;<span className="text-accent-cyan">focus</span>&rdquo;: &ldquo;Full-stack Systems, Performance&rdquo;,</p>
-          <p>&ldquo;<span className="text-accent-cyan">location</span>&rdquo;: &ldquo;Gurugram, India&rdquo;,</p>
+          <p>&ldquo;<span className="text-accent-cyan">focus</span>&rdquo;: &ldquo;Full-stack Systems, Performance, Scalability&rdquo;,</p>
+          <p>&ldquo;<span className="text-accent-cyan">location</span>&rdquo;: &ldquo;Bangalore, India&rdquo;,</p>
           <p>&ldquo;<span className="text-accent-cyan">motto</span>&rdquo;: &ldquo;Solve real-world problems with scalable code.&rdquo;</p>
         </div>
       );
@@ -67,14 +67,15 @@ export default function About() {
       output = (
         <div className="pl-4 border-l border-white/5 space-y-1">
           <p className="text-emerald-400">✓ Languages: Java, JavaScript, TypeScript, Python</p>
-          <p className="text-emerald-400">✓ Frontend: React.js, Next.js, React Native</p>
-          <p className="text-emerald-400">✓ Backend: Node.js, Flask, Express</p>
-          <p className="text-emerald-400">✓ Databases: MongoDB, PostgreSQL, BigQuery</p>
+          <p className="text-emerald-400">✓ Frameworks: React.js, Next.js, React Native, Node.js, Flask</p>
+          <p className="text-emerald-400">✓ Databases: MongoDB, PostgreSQL, MySQL, BigQuery</p>
+          <p className="text-emerald-400">✓ Tools & AI: Git, Docker, Elasticsearch, Redis, OpenAI GPT-5</p>
         </div>
       );
     } else if (trimmed === "node contact.js") {
       output = (
         <div className="pl-4 border-l border-white/5 space-y-1">
+          <p>Phone: <a href="tel:+918544970148" className="text-accent-cyan hover:underline">+91 8544970148</a></p>
           <p>Email: <a href="mailto:gmanav405@gmail.com" className="text-accent-cyan hover:underline">gmanav405@gmail.com</a></p>
           <p>LinkedIn: <a href="https://linkedin.com/in/manav-gupta2804" target="_blank" rel="noopener noreferrer" className="text-accent-cyan hover:underline">linkedin.com/in/manav-gupta2804</a></p>
           <p>GitHub: <a href="https://github.com/ManavGupta0844" target="_blank" rel="noopener noreferrer" className="text-accent-cyan hover:underline">github.com/ManavGupta0844</a></p>
@@ -136,16 +137,13 @@ export default function About() {
             className="lg:col-span-7 flex flex-col space-y-6 text-gray-300 leading-relaxed text-base"
           >
             <p className="text-lg text-white font-medium">
-              I am a Software Developer passionate about building robust backend architectures and highly intuitive user interfaces.
+              Software Developer with hands-on experience in building full-stack applications. Adept in developing end-to-end features, optimizing performance, and improving user experience across web and mobile platforms.
             </p>
             <p>
-              I have hands-on experience building and scaling full-stack applications used by{" "}
-              <span className="text-accent-cyan font-semibold">12,000+ merchants</span> in production.
-              My work spans web and mobile platforms, focusing on end-to-end features, latency optimization, and session management.
+              I have engineered cross-platform scheduling solutions that <span className="text-accent-cyan font-semibold">reduced customer complaints by 28%</span>, automated data pipelines using Kubernetes CronJobs to index high volumes into Elasticsearch, and implemented secure asynchronous business onboarding flows.
             </p>
             <p>
-              Whether it is architecting CronJob-based analytics pipelines, optimizing redundant API requests,
-              or implementing secure authentication systems with JWT + Redis, I approach software engineering with a focus on performance, reliability, and real-world impact.
+              Whether it is migrating legacy frontends to modular component-based architectures or creating AI-driven sentiment analysis dashboards powered by LLMs (OpenAI GPT-5), I approach software engineering with a focus on scalability, reliability, and real-world business impact.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6">
@@ -155,7 +153,7 @@ export default function About() {
                 </div>
                 <div>
                   <h4 className="text-sm font-semibold text-white">Location</h4>
-                  <p className="text-xs text-gray-400">Gurugram, India</p>
+                  <p className="text-xs text-gray-400">Bangalore, India</p>
                 </div>
               </div>
               <div className="flex items-start space-x-3">

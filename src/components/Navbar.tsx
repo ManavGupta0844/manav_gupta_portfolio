@@ -114,13 +114,15 @@ export default function Navbar() {
             </ul>
 
             {/* Resume Button */}
-            <button
-              onClick={() => window.print()}
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center space-x-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-full bg-gradient-to-r from-accent-indigo to-accent-purple text-white shadow-lg shadow-accent-indigo/20 hover:shadow-accent-indigo/35 hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 cursor-pointer"
             >
               <FileText className="w-3.5 h-3.5" />
               <span>Resume</span>
-            </button>
+            </a>
           </div>
 
           {/* Mobile Navigation Toggle */}
@@ -149,7 +151,7 @@ export default function Navbar() {
             <div className="px-6 py-6 flex flex-col space-y-6">
               <ul className="flex flex-col space-y-4">
                 {NAV_ITEMS.map((item) => (
-                  <li key={item.label}>
+                   <li key={item.label}>
                     <a
                       href={item.href}
                       onClick={(e) => handleNavClick(e, item.href)}
@@ -163,16 +165,16 @@ export default function Navbar() {
                 ))}
               </ul>
               <div className="pt-4 border-t border-white/5 flex flex-col space-y-3">
-                <button
-                  onClick={() => {
-                    setIsOpen(false);
-                    window.print();
-                  }}
+                <a
+                  href="/resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setIsOpen(false)}
                   className="w-full flex items-center justify-center space-x-1.5 px-4 py-3 text-sm font-semibold uppercase tracking-wider rounded-xl bg-gradient-to-r from-accent-indigo to-accent-purple text-white shadow-lg transition-all cursor-pointer"
                 >
                   <FileText className="w-4 h-4" />
                   <span>Resume</span>
-                </button>
+                </a>
               </div>
             </div>
           </motion.div>

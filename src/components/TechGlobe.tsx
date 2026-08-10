@@ -23,15 +23,17 @@ const SKILL_TAGS = [
   { name: "PostgreSQL", category: "db", color: "from-blue-600 to-indigo-800" },
   { name: "MySQL", category: "db", color: "from-amber-500 to-orange-700" },
   { name: "BigQuery", category: "db", color: "from-red-500 to-rose-600" },
-  // Tools
+  // Tools & DevOps
   { name: "Docker", category: "tool", color: "from-blue-500 to-sky-600" },
+  { name: "Kubernetes", category: "tool", color: "from-blue-600 to-indigo-600" },
   { name: "Redis", category: "tool", color: "from-red-600 to-rose-700" },
   { name: "Elasticsearch", category: "tool", color: "from-cyan-500 to-teal-600" },
   { name: "Git", category: "tool", color: "from-orange-600 to-red-700" },
-  // AI Tools
+  // AI Tools & Models
   { name: "Cursor", category: "ai", color: "from-cyan-400 to-blue-600" },
   { name: "GitHub Copilot", category: "ai", color: "from-indigo-500 to-purple-700" },
-  { name: "Claude Code", category: "ai", color: "from-amber-600 to-amber-800" }
+  { name: "Claude Code", category: "ai", color: "from-amber-600 to-amber-800" },
+  { name: "OpenAI GPT-5", category: "ai", color: "from-emerald-400 to-teal-600" }
 ];
 
 function SkillWord({

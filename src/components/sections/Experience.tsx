@@ -13,53 +13,39 @@ interface Achievement {
 
 const ACHIEVEMENTS: Achievement[] = [
   {
-    title: "Merchant Availability & Holiday Management",
+    title: "Business Availability Feature",
     tech: ["Java", "React.js", "React Native"],
-    description: "Designed and developed a cross-platform scheduling system with conflict resolution logic.",
-    details: ["Reduced order cancellations by 10% across web and mobile platforms."],
+    description: "Developed a scheduling system for businesses to update their availability via web or mobile.",
+    details: ["Reduced end customer complaints by 28% and improved overall customer satisfaction scores."],
     icon: <Calendar className="w-5 h-5 text-accent-indigo" />
   },
   {
-    title: "Business Analytics Dashboard",
+    title: "Analytics Dashboard",
     tech: ["Java", "Kubernetes", "BigQuery", "Elasticsearch"],
-    description: "Developed a scheduled pipeline using CronJobs to sync large-scale analytics data into a search index.",
-    details: ["Significantly reduced query latency for business reports."],
+    description: "Developed a dashboard for business owners to track various operational and revenue KPIs.",
+    details: ["Created a pipeline using CronJobs to index high volumes of analytics data into Elasticsearch, reducing query costs and improving data aggregation."],
     icon: <Database className="w-5 h-5 text-accent-cyan" />
   },
   {
-    title: "Authentication & Session Management",
-    tech: ["Next.js", "JWT", "Redis"],
-    description: "Developed OTP-based authentication with secure token lifecycle and session management.",
-    details: ["Enabled role-based access control supporting 10,000+ daily active sessions."],
-    icon: <ShieldAlert className="w-5 h-5 text-rose-400" />
-  },
-  {
-    title: "Merchant Onboarding Workflow",
+    title: "New Business Onboarding",
     tech: ["Node.js", "React.js", "Next.js"],
-    description: "Designed and developed asynchronous onboarding workflows with polling-based state sync.",
-    details: ["Enabled 2,500+ merchant activations with real-time progress tracking."],
+    description: "Designed and developed asynchronous workflows for onboarding new businesses onto the platform.",
+    details: ["Enabled real-time progress tracking of merchant applications across multiple registration checkpoints."],
     icon: <Zap className="w-5 h-5 text-amber-400" />
   },
   {
-    title: "Merchant Portal Revamp",
+    title: "Codebase Migration",
     tech: ["Next.js", "React.js", "TypeScript"],
-    description: "Redeveloped the merchant portal from a legacy class-based codebase to a modern component-based system.",
-    details: ["Releasing in stages via iframe structures with postMessage-based cross-frame communication."],
+    description: "Migrated legacy frontend classes to a modern, maintainable component-based architecture.",
+    details: ["Released in modular phases via iframe structures to ensure seamless integrations and uninterrupted 24/7 service."],
     icon: <Globe className="w-5 h-5 text-accent-purple" />
   },
   {
-    title: "LLM Features",
-    tech: ["Python", "Flask", "Node.js"],
-    description: "Implemented AI-driven merchant insights and automated rejection explanations via a microservice.",
-    details: ["Ensured consistent output quality and automated merchant review steps in production."],
-    icon: <Sparkles className="w-5 h-5 text-indigo-400" />
-  },
-  {
-    title: "Performance Optimization",
-    tech: ["React.js", "Next.js", "Redis"],
-    description: "Optimized portal performance by eliminating redundant API calls.",
-    details: ["Utilized a centralized store and caching heavy API responses, improving load times on high-traffic screens."],
-    icon: <CheckCircle className="w-5 h-5 text-emerald-400" />
+    title: "AI-driven Insights for Businesses",
+    tech: ["Python", "Flask", "Node.js", "OpenAI GPT-5"],
+    description: "Developed an AI-driven sentiment analysis dashboard for premium business users.",
+    details: ["Surfaced key actionable insights based on customer feedback trends to refine promotional strategies."],
+    icon: <Sparkles className="w-5 h-5 text-emerald-400" />
   }
 ];
 
@@ -100,12 +86,12 @@ export default function Experience() {
             </div>
             <div className="flex items-center space-x-2 text-gray-400 font-mono text-sm bg-white/5 px-3 py-1.5 rounded-lg border border-white/5 w-fit">
               <Calendar className="w-4 h-4 text-accent-indigo" />
-              <span>April 2025 – Present</span>
+              <span>April 2025 – April 2026</span>
             </div>
           </div>
           
           <p className="text-sm text-gray-300 leading-relaxed mt-6 border-t border-white/5 pt-6">
-            Core developer responsible for building, optimizing, and maintaining critical systems that empower merchants on the Magicpin platform. Driven multiple high-impact features spanning analytics pipelines, cross-platform UI engineering, performance scaling, and AI insights.
+            Core developer responsible for developing end-to-end features, optimizing performance, and improving user experience across web and mobile platforms. Built scalable backend pipelines and AI-driven dashboards empowering merchants in production.
           </p>
         </motion.div>
 
